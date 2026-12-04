@@ -1,3 +1,5 @@
+> Maintained in [chirag127/tiktok-india-unlock-userscript](https://github.com/chirag127/tiktok-india-unlock-userscript). [Install](https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # TikTok India Unlock
 
 Hands a TikTok link to a working mirror when tiktok.com is blocked or region-gated, with an editable mirror list.
@@ -7,7 +9,7 @@ Hands a TikTok link to a working mirror when tiktok.com is blocked or region-gat
 Follow the [install guide](https://github.com/chirag127/userscript-install-guide), then install:
 
 ```
-https://github.com/chirag127/tiktok-india-unlock-userscript/raw/main/tiktok-india-unlock-userscript.user.js
+https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js
 ```
 
 ## Usage

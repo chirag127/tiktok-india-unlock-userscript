@@ -12,9 +12,9 @@
 // @match        https://www.tiktokv.com/*
 // @icon         https://www.tiktok.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/tiktok-india-unlock-userscript
-// @supportURL   https://github.com/chirag127/tiktok-india-unlock-userscript/issues
-// @downloadURL  https://github.com/chirag127/tiktok-india-unlock-userscript/raw/main/tiktok-india-unlock-userscript.user.js
-// @updateURL    https://github.com/chirag127/tiktok-india-unlock-userscript/raw/main/tiktok-india-unlock-userscript.user.js
+// @supportURL  https://github.com/chirag127/tiktok-india-unlock-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/tiktok-india-unlock-userscript/main/tiktok-india-unlock.user.js
 // @grant        GM_getValue
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
