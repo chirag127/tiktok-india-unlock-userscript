@@ -41,6 +41,7 @@ This checks syntax only, not live-site behavior.
 - `tiktok-india-unlock-userscript.user.js` - identical copy of the same file.
 - `AGENTS.md` - agent rules.
 - `okf/` - knowledge bundle.
+- `LICENSE` - MIT license.
 
 ## Limits
 
