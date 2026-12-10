@@ -13,14 +13,6 @@ generated: {by: claude-code, at: 2026-12-07}
 node --check tiktok-india-unlock.user.js
 ```
 
-Healthy output: nothing, exit code 0. Verified 2026-12-07.
-
-## Copies match
-
-```
-cmp tiktok-india-unlock.user.js tiktok-india-unlock-userscript.user.js
-```
-
-Healthy output: nothing, exit code 0. Verified 2026-12-07.
+Healthy output: nothing, exit code 0. Verified 2026-12-10.
 
 No test suite exists. Live behavior needs a manual check on a matching page.

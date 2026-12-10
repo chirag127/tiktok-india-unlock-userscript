@@ -12,4 +12,4 @@ generated: {by: claude-code, at: 2026-12-07}
 - Single file, no build. Bump @version; @updateURL and @downloadURL point at raw main.
 - Links open with `noopener`.
 - Alt+U is ignored while typing in inputs.
-- Two identical .user.js files are tracked. Why is unclear [GUESS: legacy install URL].
+- Only `tiktok-india-unlock.user.js` is tracked. It is the @updateURL and install target. The byte-identical `tiktok-india-unlock-userscript.user.js` copy was removed on 2026-12-10.

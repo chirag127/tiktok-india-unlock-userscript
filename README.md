@@ -38,7 +38,6 @@ This checks syntax only, not live-site behavior.
 ## Project layout
 
 - `tiktok-india-unlock.user.js` - the userscript (the product).
-- `tiktok-india-unlock-userscript.user.js` - identical copy of the same file.
 - `AGENTS.md` - agent rules.
 - `okf/` - knowledge bundle.
 - `LICENSE` - MIT license.
